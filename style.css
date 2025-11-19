@@ -1,0 +1,300 @@
+/* font-family: "iowan-old-style-bt", sans-serif;
+font-weight: 400;
+font-style: normal;
+
+bold
+
+font-family: "iowan-old-style-bt", sans-serif;
+font-weight: 700;
+font-style: normal;
+
+bold italic
+
+font-family: "iowan-old-style-bt", sans-serif;
+font-weight: 700;
+font-style: italic; */
+
+/* 
+italic
+
+font-family: "canto", serif;
+font-weight: 400;
+font-style: italic;
+
+semi bold italic
+
+font-family: "canto", serif;
+font-weight: 600;
+font-style: italic;
+
+bold italic
+
+font-family: "canto", serif;
+font-weight: 700;
+font-style: italic;
+*/
+
+body {
+    background-image: url(img/paperbg.jpg);
+    background-size: cover;
+}
+
+#container {
+    width: 700px;
+    margin: auto;
+    background-color: #f2ede7;
+}
+
+h1 {
+    font-family: "canto", serif;
+    font-weight: 400;
+    font-style: italic;
+    letter-spacing: 1.5pt;
+}
+
+h2 {
+    font-family: "iowan-old-style-bt", sans-serif;
+    font-weight: 700;
+    font-style: italic;
+}
+
+p {
+    font-family: "iowan-old-style-bt", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 15px;
+}
+
+header {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 10px;
+    background-color: #e0c6a6;
+    position: sticky;
+    top: 0;
+}
+
+#headertitle {
+    margin: 0px;
+    padding: 0px;
+    font-size: 15pt;
+}
+
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+nav a {
+    font-family: "iowan-old-style-bt", sans-serif;
+    font-weight: 400;
+    font-size: 13pt;
+    text-decoration: none;
+    color: black;
+}
+
+nav a:hover {
+    color: #f2ede7;
+}
+
+#title {
+    background-image: url(img/title1.jpg);
+    background-size: cover;
+    width: 700px;
+    height: 250px;
+    align-content: center;
+
+}
+
+#titletext {
+    font-size: 43pt;
+    margin: 0px;
+    text-align: center;
+}
+
+#welcome {
+    display: grid;
+    grid-template-columns: 40% 60%;
+}
+
+#welcomeimage {
+    background-image: url(img/welcome.jpg);
+    grid-column-start: 1;
+    grid-column-end: 2;
+    background-size: cover;
+    height: 200px;
+}
+
+#welcometext {
+    grid-column-start: 2;
+    grid-column-end: 3;
+    padding: 20px 10px 0px 20px;
+}
+
+#welcometext h2 {
+    margin: 0px;
+    padding: 0px;
+    font-size: 30px;
+}
+
+#aboutbutton {
+    background-image: url(img/aboutbutton.webp);
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#gallerybutton {
+    background-image: url(img/gallerybutton.jpg);
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#bookingbutton {
+    background-image: url(img/bookingbutton1.webp);
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#button a {
+    text-decoration: none;
+    padding: 10px;
+    color: black;
+    background-color: #e0c6a6;
+    border-radius: 15px;
+}
+
+h3 {
+    font-weight: 600;
+    font-size: 18px;
+    padding: 0px;
+    margin: 0px;
+}
+
+#button a:hover {
+    background-color: #bce1f7;
+    color: grey;
+}
+
+#button {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 15px;
+    height: 150px;
+    margin: 15px;
+}
+
+footer {
+    background-color: #ead6c1;
+}
+
+#footertitle {
+    text-align: center;
+    padding: 10px;
+    margin: 0px;
+}
+
+#footerinfo {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+}
+
+#address,
+#email,
+#number {
+    padding-left: 10px;
+    padding-right: 10px;
+    text-align: center;
+}
+
+#stickyfooter {
+    position: sticky;
+    bottom: 0;
+    background-color: #e0c6a6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#icons {
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+}
+
+#icons a {
+    color: black;
+}
+
+#icons a:hover {
+    color: #f2ede7;
+}
+
+#galleryrow1 {
+    height: 200px;
+    display: grid;
+    grid-template-columns: 33% 33% 33%;
+}
+
+#galleryimg1 {
+    background-image: url(img/galleryimg1.jpg);
+    background-size: cover;
+    grid-column-start: 1;
+    grid-column-end: 3;
+    background-position: left bottom;
+}
+
+#galleryimg2 {
+    background-image: url(img/galleryimg2.jpg);
+    background-size: cover;
+    grid-column-start: 3;
+    grid-column-end: 4;
+    background-position: center;
+}
+
+#galleryrow2 {
+    height: 200px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+#galleryimg3 {
+    background-image: url(img/galleryimg3.jpg);
+    background-size: cover;
+    grid-column-start: 1;
+    grid-column-end: 2;
+    background-position: right center;
+}
+
+#galleryimg4 {
+    background-image: url(img/galleryimg4.jpg);
+    background-size: cover;
+    grid-column-start: 2;
+    grid-column-end: 3;
+    background-position: center bottom;
+}
+
+#galleryimg5 {
+    background-image: url(img/galleryimg5.webp);
+    background-size: cover;
+    grid-column-start: 3;
+    grid-column-end: 4;
+    background-position: center;
+}
+
+#galleryimg6 {
+    background-image: url(img/galleryimg6.webp);
+    background-size: cover;
+    grid-column-start: 4;
+    grid-column-end: 5;
+    background-position: center;
+}
